@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZonaBantu - Joki Tugas & Coding</title>
+    <!-- MENGGUNAKAN TAILWIND V3 PLAY CDN UNTUK BROWSER -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-slate-100 antialiased font-sans min-h-screen selection:bg-blue-500 selection:text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 bg-slate-950/70 backdrop-blur-md border-b border-slate-800 z-50">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-blue-400 tracking-tight">Zona<span class="text-white">Bantu.</span></a>
+            <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                <a href="#layanan" class="hover:text-blue-400 transition">Layanan</a>
+                <a href="#keunggulan" class="hover:text-blue-400 transition">Keunggulan</a>
+                <a href="#cara-order" class="hover:text-blue-400 transition">Cara Order</a>
+            </div>
+            <a href="https://wa.me/6285833187417?text=Halo%20ZonaBantu,%20mau%20order%20joki%20dong" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition shadow-lg shadow-blue-500/20">Hubungi Kami</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="pt-40 pb-24 px-4 max-w-4xl mx-auto text-center relative overflow-hidden">
+        <!-- Efek Glow Dekoratif di Background -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl -z-10"></div>
+        
+        <span class="bg-blue-950/80 text-blue-400 text-xs font-semibold px-3 py-1 rounded-full border border-blue-800/60 uppercase tracking-wider backdrop-blur-xs">Solusi Deadline Kamu</span>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mt-5 mb-6 leading-tight">
+            Tugas Numpuk & Deadline Mepet? <br class="hidden md:block">
+            Biar <span class="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">ZonaBantu</span> Yang Beresin!
+        </h1>
+        <p class="text-base md:text-lg text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+            Gak perlu stres begadang. Serahkan tugas kuliah (Makalah, Laporan Praktikum, PPT) dan coding kamu ke tim ahli kami. Amanah, cepat, dan privasi aman 100%.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+            <a href="https://wa.me/6285833187417?text=Halo%20ZonaBantu,%20mau%20tanya%20harga%20joki" target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-8 py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-900/40">
+                💬 Konsultasi Gratis via WA
+            </a>
+            <a href="#layanan" class="w-full sm:w-auto bg-slate-900/80 hover:bg-slate-800 text-slate-200 font-semibold px-8 py-3.5 rounded-xl transition border border-slate-800 backdrop-blur-xs">
+                Lihat Layanan
+            </a>
+        </div>
+    </section>
+
+    <!-- LAYANAN SECTION -->
+    <section id="layanan" class="py-24 bg-slate-950/40 border-y border-slate-900/60 relative">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-white">Layanan Yang Kami Sediakan</h2>
+                <p class="text-sm md:text-base text-slate-400 mt-2">Pilih jenis bantuan yang kamu butuhkan sekarang.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Card 1: Tugas -->
+                <div class="p-8 rounded-2xl border border-slate-800/80 bg-slate-900/40 hover:bg-slate-900/70 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-950/60 border border-blue-800/40 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition duration-300">📚</div>
+                        <h3 class="text-xl font-bold text-white mb-3">Tugas Akademik</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-6">Pembuatan makalah, rangkuman, presentasi PPT, esai, laporan praktikum, hingga analisis olah data tingkat lanjut.</p>
+                    </div>
+                    <div>
+                        <span class="inline-block text-xs font-semibold text-blue-400 bg-blue-950/60 border border-blue-900/50 px-3 py-1.5 rounded-lg">Mulai Rp 25k</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Coding -->
+                <div class="p-8 rounded-2xl border border-slate-800/80 bg-slate-900/40 hover:bg-slate-900/70 hover:border-purple-500/40 hover:shadow-xl hover:shadow-purple-500/5 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 bg-purple-950/60 border border-purple-800/40 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition duration-300">💻</div>
+                        <h3 class="text-xl font-bold text-white mb-3">Joki Coding & IT</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-6">Tugas pemrograman, pembuatan website (HTML/PHP), aplikasi mobile, basis data MySQL, hingga proyek embedded system Arduino/IoT.</p>
+                    </div>
+                    <div>
+                        <span class="inline-block text-xs font-semibold text-purple-400 bg-purple-950/60 border border-purple-900/50 px-3 py-1.5 rounded-lg">Mulai Rp 50k</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEUNGGULAN SECTION -->
+    <section id="keunggulan" class="py-24 max-w-6xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-white">Kenapa Harus ZonaBantu?</h2>
+            <p class="text-sm md:text-base text-slate-400 mt-2">Kami berkomitmen memberikan pelayanan terbaik demi nilai dan kepuasanmu.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="p-5 bg-slate-900/30 rounded-xl border border-slate-900 hover:border-slate-800 transition">
+                <div class="text-3xl mb-3">⚡</div>
+                <h4 class="font-bold text-white mb-2">Super Sat-Set</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Pengerjaan kilat sesuai dengan kesepakatan deadline kamu.</p>
+            </div>
+            <div class="p-5 bg-slate-900/30 rounded-xl border border-slate-900 hover:border-slate-800 transition">
+                <div class="text-3xl mb-3">🔒</div>
+                <h4 class="font-bold text-white mb-2">Privasi Aman</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Data pribadi dan nama instansi dijamin rahasia 100%.</p>
+            </div>
+            <div class="p-5 bg-slate-900/30 rounded-xl border border-slate-900 hover:border-slate-800 transition">
+                <div class="text-3xl mb-3">🛠️</div>
+                <h4 class="font-bold text-white mb-2">Bisa Revisi</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Ada bagian yang kurang sreg? Tenang, bisa kami sesuaikan lagi.</p>
+            </div>
+            <div class="p-4 bg-slate-900/30 rounded-xl border border-slate-900 hover:border-slate-800 transition">
+                <div class="text-3xl mb-3">💰</div>
+                <h4 class="font-bold text-white mb-2">Harga Mahasiswa</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Tarif bersahabat yang pas banget buat kantong mahasiswa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARA ORDER SECTION -->
+    <section id="cara-order" class="py-24 bg-gradient-to-r from-slate-900 to-blue-950 text-white rounded-t-[2.5rem] border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold">3 Langkah Praktis Order</h2>
+                <p class="text-sm text-slate-400 mt-2">Gak pakai ribet, tugas selesai sambil rebahan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <div class="flex flex-col items-center text-center">
+                    <span class="w-10 h-10 rounded-full bg-blue-600/30 text-blue-400 border border-blue-500/40 flex items-center justify-center font-bold mb-4 shadow-md">1</span>
+                    <h3 class="font-bold mb-2 text-lg">Kirim Detail Tugas</h3>
+                    <p class="text-sm text-slate-400 max-w-xs leading-relaxed">Chat kami via WA dan lampirkan soal, instruksi, beserta deadline pengerjaan.</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <span class="w-10 h-10 rounded-full bg-blue-600/30 text-blue-400 border border-blue-500/40 flex items-center justify-center font-bold mb-4 shadow-md">2</span>
+                    <h3 class="font-bold mb-2 text-lg">Deal Harga</h3>
+                    <p class="text-sm text-slate-400 max-w-xs leading-relaxed">Admin mengestimasi biaya. Setelah sepakat, admin langsung dikerjakan.</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <span class="w-10 h-10 rounded-full bg-blue-600/30 text-blue-400 border border-blue-500/40 flex items-center justify-center font-bold mb-4 shadow-md">3</span>
+                    <h3 class="font-bold mb-2 text-lg">Pelunasan & Serah Hasil</h3>
+                    <p class="text-sm text-slate-400 max-w-xs leading-relaxed">Setelah selesai, kami kirim bukti hasil pengerjaan. Lakukan pelunasan dan file siap dikirim penuh!</p>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center border-t border-slate-800/80 pt-12">
+                <p class="text-base text-slate-300 mb-5">Tunggu apa lagi? Kurangi beban pikiranmu sekarang.</p>
+                <a href="https://wa.me/6285833187417?text=Halo%20ZonaBantu,%20mau%20order%20sekarang" target="_blank" class="inline-block bg-blue-600 hover:bg-blue-500 text-white font-semibold px-8 py-4 rounded-xl transition shadow-lg shadow-blue-500/20">
+                    Hubungi Admin ZonaBantu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-600 text-xs py-8 text-center border-t border-slate-900/80">
+        <p>&copy; 2026 ZonaBantu. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
